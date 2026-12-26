@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-26 05:26 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-26 05:28 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -158,6 +158,16 @@
       "isAdult": false
     },
     {
+      "name": "豪华",
+      "url": "https://haohuazy.com/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "🎬豪华",
+      "url": "https://hhzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "虎牙",
       "url": "https://huyazy.net/api.php/provide/vod/",
       "isAdult": false
@@ -238,6 +248,11 @@
       "isAdult": false
     },
     {
+      "name": "爱奇艺",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "U酷",
       "url": "https://api.ukuapi.com/api.php/provide/vod",
       "isAdult": false
@@ -270,11 +285,6 @@
     {
       "name": "爱坤",
       "url": "https://ikunzyapi.com/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "爱奇艺",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
