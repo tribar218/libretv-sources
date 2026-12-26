@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-26 05:16 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-26 05:18 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -68,6 +68,11 @@
       "isAdult": false
     },
     {
+      "name": "无尽资源③",
+      "url": "https://api.wujinapi.net/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "无尽",
       "url": "https://api.wujinapi.me/api.php/provide/vod/",
       "isAdult": false
@@ -75,11 +80,6 @@
     {
       "name": "无尽资源②",
       "url": "https://api.wujinapi.cc/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "无尽资源③",
-      "url": "https://api.wujinapi.net/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -343,11 +343,6 @@
       "isAdult": true
     },
     {
-      "name": "小鸡",
-      "url": "https://api.xiaojizy.live/provide/vod/",
-      "isAdult": true
-    },
-    {
       "name": "黄色仓库",
       "url": "https://hsckzy888.com/api.php/provide/vod",
       "isAdult": true
@@ -355,6 +350,11 @@
     {
       "name": "黄色仓库",
       "url": "https://hsckzy.xyz/api.php/provide/vod",
+      "isAdult": true
+    },
+    {
+      "name": "小鸡",
+      "url": "https://api.xiaojizy.live/provide/vod/",
       "isAdult": true
     }
   ],
